@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/vTjx12Sehc6PoYVPF">
+  <a href="https://share.google/2npfiDCvvhOFVk4xY">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-3F6212?style=for-the-badge&logo=google&labelColor=1C1917&color=FACC15" alt="Open the Guide" />
   </a>
 </div>
@@ -194,7 +194,7 @@ Check structure sanity.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/vTjx12Sehc6PoYVPF">
+  <a href="https://share.google/2npfiDCvvhOFVk4xY">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-3F6212?style=for-the-badge&logo=google&labelColor=1C1917&color=FACC15" alt="Start the Guide" />
   </a>
 </div>
@@ -315,7 +315,7 @@ Yes — data fields are parsed.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/vTjx12Sehc6PoYVPF">
+  <a href="https://share.google/2npfiDCvvhOFVk4xY">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-3F6212?style=for-the-badge&logo=google&labelColor=1C1917&color=FACC15" alt="Open the Guide" />
   </a>
 </div>
